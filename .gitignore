@@ -1,0 +1,6 @@
+.DS_Store
+.ipynb_checkpoints/
+acceptance letter.pdf
+*.pth
+KS_env/
+__pycache__/
